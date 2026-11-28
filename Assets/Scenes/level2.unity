@@ -697,7 +697,7 @@ SpriteRenderer:
   m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -4890571823061052241, guid: 4447d718a59044528b3919c96a860957, type: 3}
+  m_Sprite: {fileID: -6213712745259290675, guid: a7a16eae99f8f4e42aa2ccd247be5cf9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1222,6 +1222,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1377926379}
     m_Modifications:
+    - target: {fileID: 244882630555295820, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 244882630555295820, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2828978940416388666, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2828978940416388666, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2851529092979087883, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.5727
@@ -1266,6 +1282,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: grassPrefab
       objectReference: {fileID: 0}
+    - target: {fileID: 6672631441997297149, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3023121620666126790, guid: 24c9e587798f443b7906778ff15f8b80, type: 3}
+    - target: {fileID: 7509153267565601565, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3023121620666126790, guid: 24c9e587798f443b7906778ff15f8b80, type: 3}
+    - target: {fileID: 7676832402315433937, guid: ffccbcbe33a0249cd99c80ea38ec8f44, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3023121620666126790, guid: 24c9e587798f443b7906778ff15f8b80, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -26,6 +26,9 @@ public class Player : MonoBehaviour
     int _remainingJumps;
     int _coin;
 
+    // Read-only access for other scripts (e.g. the UI). Only Player can change _coin.
+    public int Coins => _coin;
+
     void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
