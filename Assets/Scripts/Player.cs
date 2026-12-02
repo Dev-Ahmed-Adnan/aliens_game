@@ -24,10 +24,9 @@ public class Player : MonoBehaviour
     float _jumpEndTime;
     bool IsGrounded;
     int _remainingJumps;
-    int _coin;
 
-    // Read-only access for other scripts (e.g. the UI). Only Player can change _coin.
-    public int Coins => _coin;
+    // This player's data (coins, ...). It lives in GameData, so it survives level changes.
+    public PlayerData Data { get; private set; }
 
     void Awake()
     {
@@ -37,6 +36,8 @@ public class Player : MonoBehaviour
         _animator = GetComponent<Animator>();
         _aduioSource = GetComponent<AudioSource>();
         _playerInput = GetComponent<PlayerInput>();
+
+        Data = GameData.GetPlayerData(_playerInput.playerIndex);
     }
 
     void OnDrawGizmos()
@@ -125,6 +126,6 @@ public class Player : MonoBehaviour
 
     public void AddCoin()
     {
-        _coin++;
+        Data.AddCoin();
     }
 }

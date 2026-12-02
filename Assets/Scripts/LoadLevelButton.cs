@@ -7,6 +7,7 @@ public class LoadLevelButton : MonoBehaviour
 
     public void LoadLevel()
     {
+        GameData.Reset(); // new game from the menu starts with fresh player data
         SceneManager.LoadScene(_levelName);
     }
 }

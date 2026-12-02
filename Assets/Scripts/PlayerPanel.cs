@@ -15,6 +15,6 @@ public class PlayerPanel : MonoBehaviour
             if (_player == null) return;
         }
 
-        _coinsText.text = _player.Coins.ToString();
+        _coinsText.text = _player.Data.Coins.ToString();
     }
 }
