@@ -27,6 +27,11 @@ public class Frog : MonoBehaviour
     {
         _spriteRenderer.sprite = _defaultSprite;
         if (collision.collider != null) _audioSource.Play();
+
+        // Touching the frog hurts the player.
+        var player = collision.collider.GetComponent<Player>();
+        if (player != null)
+            player.TakeDamage(transform.position);
     }
 
     void Jump()
